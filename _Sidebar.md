@@ -6,4 +6,4 @@
 * [Views][views]
 * [Functions][fn]
 
-[home]: https://github.com/Abhinandan12/Test/wiki/Modules
+[module]: https://github.com/Abhinandan12/Test/wiki/Modules
