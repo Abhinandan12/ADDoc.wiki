@@ -1,7 +1,7 @@
 ## Au2 DB Table Details and its status.
 
-| **Tables Name**      | **Status** | **Description**                                                    |
-| -------------------- | ---------- | ------------------------------------------------------------------ |
+| **Tables Name**      | **Status** | **Description**                                                    | **Created By** |
+| -------------------- | ---------- | ------------------------------------------------------------------ |-----------------|
 | advertisements       | inactive   |                                                                    |
 | engine               | inactive   |                                                                    |
 | sample_cars_struct   | inactive   |                                                                    |
