@@ -5,7 +5,7 @@
 | advertisements       | inactive   |                                                                    |
 | engine               | inactive   |                                                                    |
 | sample_cars_struct   | inactive   |                                                                    |
-| tbl_adminusers       | active     | This table contains the login details of admin.                    |
+| [tbl_adminusers](https://github.com/Abhinandan12/Test/wiki/tbl_adminusers)       | active     | This table contains the login details of admin.                    |
 | tbl_carfeatures      | active     | This table contains the car features with multiple language.       |
 | tbl_cars_duplicates  | inactive   |                                                                    |
 | tbl_car_images       | inactive   |                                                                    |
