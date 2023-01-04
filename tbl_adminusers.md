@@ -20,9 +20,20 @@
 </details>
 <details>
     <summary>Relations</summary> 
+
+| Foreign table| Primary table| Joins| Description|
+| -------------| -------------| -----| -----------|
+|||||
+|||||
+|||||
 </details>
 <details>
     <summary>Unique Keys</summary> 
+
+| Key name| Columns| Description|
+| --------| -------| -----------|
+||userid|Primary key (auto incremented) constraint.|
+|||
 </details>
 <details>
     <summary>Uses</summary> 
