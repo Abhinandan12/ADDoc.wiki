@@ -17,7 +17,18 @@
 ||createddate|datetime|No|NULL||When an administrator is created.|
 ||access|varchar(255)|No|NULL||??|
 
-
+</details>
+<details>
+    <summary>Relations</summary> 
+</details>
+<details>
+    <summary>Unique Keys</summary> 
+</details>
+<details>
+    <summary>Uses</summary> 
+</details>
+<details>
+    <summary>Used By</summary> 
 </details>
 
 
