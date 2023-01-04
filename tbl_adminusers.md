@@ -2,10 +2,10 @@
 
 **Columns details**
 
-| Key | ColumnName | Data type | Null | Attributes | References | Description|
+| Key | ColumnName | Data type | Null | Default | References | Description|
 | ----| ---| -------| -----| ---------| -------------| ------------------|
-|| userid|
-||usertype|
+|Primary| userid|int(11)|No|Null||Numeric ID used for reference to a Admin Users within the database.It is Auto Incremented|
+||usertype|tinyint(4)|No|1||Type of Admin.We have defined two types of admin. "1" for Main Admin. "2" For Sub Admin.|
 ||username|
 ||phone|
 ||e-mail|
