@@ -1,6 +1,8 @@
 **Description:** We have a seperate web panel for admin where an admin can modify ads, users etc details. This table contains the credential information to get the access of admin panel.
 
-**Columns details**
+
+<details>
+    <summary>Columns details</summary> 
 
 | Key | ColumnName | Data type | Null | Default | References | Description|
 | ----| ---| -------| -----| ---------| -------------| ------------------|
@@ -15,6 +17,8 @@
 ||createddate|datetime|No|NULL||When an administrator is created.|
 ||access|varchar(255)|No|NULL||??|
 
+
+</details>
 
 
 
