@@ -6,7 +6,7 @@
 
 ![image](https://user-images.githubusercontent.com/21225083/211158700-cc2210dd-1a5b-4490-a24b-ab774ec135da.png)
 
-Now after calculating the these coordinates from reference points we check if any latitude and longitude from table [tbl_zipcodes](https://github.com/Abhinandan12/Test/wiki/tbl_zipcodes) are in between these four coordinates. If yes we group those zip codes into a fixed distance.
+Now after calculating these points from reference points we check if any latitude and longitude from table [tbl_zipcodes](https://github.com/Abhinandan12/Test/wiki/tbl_zipcodes) are in between these four point. If yes we group those zip codes into a fixed distance.
 
 <details>
     <summary>Input/Output</summary> 
