@@ -7,3 +7,16 @@
 | ------| ------| --------| ----------|
 
 </details>
+
+<details>
+   <summary>Script</summary>
+
+
+       BEGIN
+       delete from tbl_preloaded_counts;
+       insert into tbl_preloaded_counts
+       select  b.id,a.registrationyears,a.postcode,a.carmake,a.carmodel,count(1) from tmp_tbl_cars a, tbl_price_range b where a.price>=b.price_from and 
+       a.price<b.price_to and a.isactive=0 group by a.registrationyears,a.postcode,b.id,a.carmake,a.carmodel;
+       END
+
+ </details>
