@@ -35,7 +35,7 @@
 | [tbl_zipcodes](https://github.com/Abhinandan12/Test/wiki/tbl_zipcodes)         |  active         | Tbl_zipcode is a predefined table for postcode and its relevant latitude and longitude values.                |
 | test_data            |                  |                                                                    |
 | tmp_tbl_car_change   |                  |                                                                    |
-| tmp_tbl_cars         |   active         |We have triggers for delete,update and insert that sense the insertion, deletion and updation of cars in the tbl_tmp_cars table and recount the total count in the tbl_preload_count table                                                                    |
+| [tmp_tbl_cars](https://github.com/Abhinandan12/Test/wiki/tmp_tbl_cars)         |   active         |We have triggers for delete,update and insert that sense the insertion, deletion and updation of cars in the tbl_tmp_cars table and recount the total count in the tbl_preload_count table                                                                    |
 | user_cars            |                  |                                                                    |
 | zcars                |                  |                                                                    |
 | zip_coordinates      |                  |                                                                    |
