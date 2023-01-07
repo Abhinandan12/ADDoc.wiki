@@ -24,7 +24,7 @@
 | tbl_messages         | active     | Contains information of exchanged messages between buyer and sellers.|
 | tbl_models           | active           | Models of ads in multiple languages.                                                                    |
 | tbl_pincode          | inactive           |                                                                    |
-| tbl_preloaded_counts | active|stores pre counted total displayed in the main page.The main page filters combination has been used in this table for calculating cars total.Here each combination is identified by the price range.There is a procedure to generate the preload_count,To generate the entire preload count table, there is a procedure called prc_insert_update_trg_tml_tbl_cars.|
+| [tbl_preloaded_counts](https://github.com/Abhinandan12/Test/wiki/tbl_preloaded_counts) | active|stores pre counted total displayed in the main page.The main page filters combination has been used in this table for calculating cars total.Here each combination is identified by the price range.There is a procedure to generate the preload_count,To generate the entire preload count table, there is a procedure called prc_insert_update_trg_tml_tbl_cars.|
 | tbl_price_range      | active           | Each price range is defined in the tbl_price_range table, its key is being used in tbl_preloaded_count table as foreign key.                                                                   |
 | tbl_reset_token      | active           |                                                                    |
 | tbl_scrapper_record  |                  |                                                                    |
