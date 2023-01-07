@@ -6,7 +6,7 @@
 | engine               | inactive   |                                                                    |
 | sample_cars_struct   | inactive   |                                                                    |
 | [tbl_adminusers](https://github.com/Abhinandan12/Test/wiki/tbl_adminusers)       | active     | This table contains the login details of admin.                    |
-| tbl_carfeatures      | active     | This table contains the car features with multiple language.       |
+| [tbl_carfeatures](https://github.com/Abhinandan12/Test/wiki/tbl_carfeatures)      | active     | This table contains the car features with multiple language.       |
 | tbl_cars_duplicates  | inactive   |                                                                    |
 | tbl_car_images       | inactive   |                                                                    |
 | tbl_car_owner        | active     | Which car belongs to which user? Related using user_id and car_id. |
