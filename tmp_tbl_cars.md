@@ -37,18 +37,21 @@
 | |postcode|||||
 | |contact|||||
 | |transmission|||||
-| |contact|||||
-| |contact|||||
-| |contact|||||
-| |contact|||||
-| |contact|||||
-| |contact|||||
-| |contact|||||
-| |contact|||||
-| |contact|||||
-| |contact|||||
-| |contact|||||
-| |contact|||||
+| |environment|||||
+| |makeyear|||||
+| |youtubelink|||||
+| |countrycode|||||
+| |streetname|||||
+| |streetnumber|||||
+| |carfeatures|||||
+| |carpostdate|||||
+| |isactive|||||
+| |isdeleted|||||
+| |issellstatus|||||
+| |is_highlighted|||||
+| |issellstatus|||||
+| |issellstatus|||||
+| |issellstatus|||||
 
 
 </details>
