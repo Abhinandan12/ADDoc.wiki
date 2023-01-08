@@ -6,7 +6,10 @@
 
 | Key | ColumnName | Data type | Null | Default | References | Description|
 | ----| ---| -------| -----| ---------| -------------| ------------------|
-|| ||||||
+|| |carid|||||
+|| |carid|||||
+|| |carid|||||
+|| |carid|||||
 
 
 </details>
