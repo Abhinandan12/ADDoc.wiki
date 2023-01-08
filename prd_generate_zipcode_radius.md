@@ -1,12 +1,10 @@
-**Description:** This procedure is grouping the zip codes based on fixed radius and inserting all these grouped data into [tbl_zipcode_distance](https://github.com/Abhinandan12/Test/wiki/tbl_zipcode_distance).The procedure accepts inputs (p_zipcode,p_long,p_lat) and with the help of reference point (p_long,p_lat) we are calculating four points. Following are the 4 points.
+**Description:** This procedure is grouping the zip codes based on fixed radius and inserting all these grouped data into [tbl_zipcode_distance](https://github.com/Abhinandan12/Test/wiki/tbl_zipcode_distance).The procedure accepts inputs (p_zipcode,p_long,p_lat) and with the help of reference coordinate (p_long,p_lat) we are calculating four points. Following are the 4 points.
 1. v_maxlat.
 2. v_minlat
 3. v_maxlon
 4. v_minlon
 
-![image](https://user-images.githubusercontent.com/21225083/211158700-cc2210dd-1a5b-4490-a24b-ab774ec135da.png)
-
-Now after calculating these points from reference points we check if any latitude and longitude from table [tbl_zipcodes](https://github.com/Abhinandan12/Test/wiki/tbl_zipcodes) are in between these four point. If yes we group those zip codes into a fixed distance.
+Now after calculating these points from reference coordinate we check if any latitude and longitude from table [tbl_zipcodes](https://github.com/Abhinandan12/Test/wiki/tbl_zipcodes) are in between these four point. If yes we group those zip codes into a fixed Radius.
 
 <details>
     <summary>Input/Output</summary> 
