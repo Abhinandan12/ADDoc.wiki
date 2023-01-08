@@ -64,7 +64,7 @@
 | |VAT|varchar(200)|Yes|ZERO||
 | |image_source|varchar(200)|Yes|ZERO||
 | |goal_url|varchar(200)|Yes|ZERO||
-| |VB|varchar(200)|Yes||ZERO|
+| |VB|varchar(200)|Yes|ZERO||
 | |adnr|int(11|Yes|||
 | |scrapper_id|int(11)|Yes|ZERO||
 | |Company|varchar(500)|Yes|ZERO||
