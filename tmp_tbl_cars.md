@@ -59,11 +59,17 @@
 | |co2_color_class|||||
 | |Consumption|||||
 | |examination_month|||||
-| |examination_month|||||
-| |examination_month|||||
-| |examination_month|||||
-| |examination_month|||||
-| |examination_month|||||
+| |examination_year|||||
+| |Version|||||
+| |VAT|||||
+| |image_source|||||
+| |goal_url|||||
+| |VB|||||
+| |adnr|||||
+| |scrapper_id|||||
+| |Company|||||
+| |spider|||||
+
 
 
 </details>
