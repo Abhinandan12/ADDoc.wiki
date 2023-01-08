@@ -49,9 +49,21 @@
 | |isdeleted|||||
 | |issellstatus|||||
 | |is_highlighted|||||
-| |issellstatus|||||
-| |issellstatus|||||
-| |issellstatus|||||
+| |is_repeatedupload|||||
+| |is_topposition|||||
+| |is_bestresult|||||
+| |total_views|||||
+| |total_comment|||||
+| |total_like|||||
+| |co2|||||
+| |co2_color_class|||||
+| |Consumption|||||
+| |examination_month|||||
+| |examination_month|||||
+| |examination_month|||||
+| |examination_month|||||
+| |examination_month|||||
+| |examination_month|||||
 
 
 </details>
