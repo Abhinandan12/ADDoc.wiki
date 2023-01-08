@@ -6,69 +6,69 @@
 
 | Key | ColumnName | Data type | Null | Default | References | Description|
 | ----| ---| -------| -----| ---------| -------------| ------------------|
-| |carid|int(11)||||
-| |userid|int(11)||||
-| |cartitleurl|text||||
-| |cartitlename|text||||
-| |sellerttype|int(11)||||
-| |carmake|varchar(255)||||
-| |carmodel|varchar(255)||||
-| |kilometers|int(11)||||
-| |price|int(255)||||
-| |registrationmonth|int(11)||||
-| |registrationyears|int(11)||||
-| |damegedcar|varchar(25) ||||
-| |green_epa_sticker|int(11) ||||
-| |power|int(11) ||||
-| |emissionclass|varchar(255||||
-| |carcondition|varchar(255||||
-| |type|varchar(255||||
-| |warranty|varchar(25)||||
-| |engine_size|varchar(255) ||||
-| |engine_type|varchar(255) ||||
-| |assembly|varchar(255) ||||
-| |color|varchar(255) ||||
-| |insurance|varchar(255) ||||
-| |location|text||||
-| |description|text||||
-| |latitude|double||||
-| |longitude|double||||
-| |city|varchar(150)||||
-| |postcode|int(6)||||
-| |contact|varchar(15)||||
-| |transmission|varchar(100)||||
-| |environment|varchar(100)||||
-| |makeyear|varchar(255) ||||
-| |youtubelink|varchar(255) ||||
-| |countrycode|varchar(25)||||
-| |streetname|varchar(255)||||
-| |streetnumber|varchar(255)||||
-| |carfeatures|text||||
-| |carpostdate|datetime||||
-| |isactive|tinyint(4) ||||
-| |isdeleted|tinyint(4)||||
-| |issellstatus|tinyint(4)||||
-| |is_highlighted|tinyint(4)||||
-| |is_repeatedupload|tinyint(4)||||
-| |is_topposition|tinyint(4)||||
-| |is_bestresult|tinyint(4)||||
-| |total_views|int(11)||||
-| |total_comment|int(11)||||
-| |total_like|int(11)||||
-| |co2|text||||
-| |co2_color_class|varchar(200)||||
-| |Consumption|text||||
-| |examination_month|int(11)||||
-| |examination_year|int(11) ||||
-| |Version|varchar(200)||||
-| |VAT|varchar(200)||||
-| |image_source|varchar(200)||||
-| |goal_url|varchar(200)||||
-| |VB|varchar(200)||||
-| |adnr|int(11||||
-| |scrapper_id|int(11)||||
-| |Company|varchar(500)||||
-| |spider|varchar(500)||||
+| |carid|int(11)|No|||
+| |userid|int(11)|No|||
+| |cartitleurl|text|No|||
+| |cartitlename|text|No|||
+| |sellerttype|int(11)|No|||
+| |carmake|varchar(255)|No|||
+| |carmodel|varchar(255)|No|||
+| |kilometers|int(11)|No|||
+| |price|int(255)|No|||
+| |registrationmonth|int(11)|Yes|ZERO||
+| |registrationyears|int(11)|No|||
+| |damegedcar|varchar(25) |Yes|ZERO||
+| |green_epa_sticker|int(11) |Yes|ZERO||
+| |power|int(11) |No|ZERO||
+| |emissionclass|varchar(255|Yes|ZERO||
+| |carcondition|varchar(255|Yes|ZERO||
+| |type|varchar(255|Yes|ZERO||
+| |warranty|varchar(25)|Yes|ZERO||
+| |engine_size|varchar(255) |Yes|ZERO||
+| |engine_type|varchar(255) |Yes|ZERO||
+| |assembly|varchar(255) |Yes|ZERO||
+| |color|varchar(255) |Yes|ZERO||
+| |insurance|varchar(255) |Yes|ZERO||
+| |location|text|Yes|ZERO||
+| |description|text|Yes|ZERO||
+| |latitude|double|Yes|ZERO||
+| |longitude|double|Yes|ZERO||
+| |city|varchar(150)|Yes|ZERO||
+| |postcode|int(6)|Yes|ZERO||
+| |contact|varchar(15)|Yes|ZERO||
+| |transmission|varchar(100)|Yes|ZERO||
+| |environment|varchar(100)|Yes|ZERO||
+| |makeyear|varchar(255) |Yes|ZERO||
+| |youtubelink|varchar(255) |Yes|ZERO||
+| |countrycode|varchar(25)|Yes|ZERO||
+| |streetname|varchar(255)|Yes|ZERO||
+| |streetnumber|varchar(255)|Yes|ZERO||
+| |carfeatures|text|Yes|ZERO||
+| |carpostdate|datetime|Yes|ZERO||
+| |isactive|tinyint(4) |Yes|ZERO||
+| |isdeleted|tinyint(4)|Yes|ZERO||
+| |issellstatus|tinyint(4)|Yes|ZERO||
+| |is_highlighted|tinyint(4)|Yes|ZERO||
+| |is_repeatedupload|tinyint(4)|Yes|ZERO||
+| |is_topposition|tinyint(4)|Yes|ZERO||
+| |is_bestresult|tinyint(4)|Yes|ZERO||
+| |total_views|int(11)|Yes|ZERO||
+| |total_comment|int(11)|Yes|ZERO||
+| |total_like|int(11)|Yes|ZERO||
+| |co2|text|Yes|ZERO||
+| |co2_color_class|varchar(200)|Yes|ZERO||
+| |Consumption|text|Yes|ZERO||
+| |examination_month|int(11)|Yes|ZERO||
+| |examination_year|int(11) |Yes|ZERO||
+| |Version|varchar(200)|Yes|ZERO||
+| |VAT|varchar(200)|Yes|ZERO||
+| |image_source|varchar(200)|Yes|ZERO||
+| |goal_url|varchar(200)|Yes|ZERO||
+| |VB|varchar(200)|Yes||ZERO|
+| |adnr|int(11|Yes|||
+| |scrapper_id|int(11)|Yes|ZERO||
+| |Company|varchar(500)|Yes|ZERO||
+| |spider|varchar(500)|Yes|ZERO||
 
 
 
