@@ -6,37 +6,37 @@
 
 | Key | ColumnName | Data type | Null | Default | References | Description|
 | ----| ---| -------| -----| ---------| -------------| ------------------|
-|| |carid|||||
-|| |userid|||||
-|| |cartitleurl|||||
-|| |cartitlename|||||
-|| |sellerttype|||||
-|| |carmake|||||
-|| |carmodel|||||
-|| |kilometers|||||
-|| |price|||||
-|| |registrationmonth|||||
-|| |registrationyears|||||
-|| |damegedcar|||||
-|| |green_epa_sticker|||||
-|| |power|||||
-|| |emissionclass|||||
-|| |carcondition|||||
-|| |type|||||
-|| |warranty|||||
-|| |engine_size|||||
-|| |engine_type|||||
-|| |assembly|||||
-|| |color|||||
-|| |insurance|||||
-|| |location|||||
-|| |description|||||
-|| |latitude|||||
-|| |longitude|||||
-|| |city|||||
-|| |postcode|||||
-|| |contact|||||
-|| |transmission|||||
+| |carid|||||
+| |userid|||||
+| |cartitleurl|||||
+| |cartitlename|||||
+| |sellerttype|||||
+| |carmake|||||
+| |carmodel|||||
+| |kilometers|||||
+| |price|||||
+| |registrationmonth|||||
+| |registrationyears|||||
+| |damegedcar|||||
+| |green_epa_sticker|||||
+| |power|||||
+| |emissionclass|||||
+| |carcondition|||||
+| |type|||||
+| |warranty|||||
+| |engine_size|||||
+| |engine_type|||||
+| |assembly|||||
+| |color|||||
+| |insurance|||||
+| |location|||||
+| |description|||||
+| |latitude|||||
+| |longitude|||||
+| |city|||||
+| |postcode|||||
+| |contact|||||
+| |transmission|||||
 
 
 </details>
