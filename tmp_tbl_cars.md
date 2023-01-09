@@ -7,7 +7,7 @@
 | Key | ColumnName | Data type | Null | Default | References | Description|
 | ----| ---| -------| -----| ---------| -------------| ------------------|
 |PRIMARY |carid|int(11)|No|||Each ad is assigned with a unique number.|
-| |userid|int(11)|No|||
+| |userid|int(11)|No|||We have two kinds of ads.One which registered users of au2mobile are posting. For this case *userid* in this table is same as *u_id* of table [tbl_users](https://github.com/Abhinandan12/Test/wiki/tbl_users) . Second kind of ads which we have from other networks in this case we fix *userid* that is **194** .|
 | |cartitleurl|text|No|||
 | |cartitlename|text|No|||
 | |sellerttype|int(11)|No|||
