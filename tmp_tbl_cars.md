@@ -8,35 +8,35 @@
 | ----| ---| -------| -----| ---------| -------------| ------------------|
 |PRIMARY |carid|int(11)|No|||Each ad is assigned with a unique number.|
 | |userid|int(11)|No|||We have two kinds of ads.One which registered users of au2mobile are posting. For this case *userid* in this table is same as *u_id* of table [tbl_users](https://github.com/Abhinandan12/Test/wiki/tbl_users) . Second kind of ads which we have from other networks in this case we have fixed *userid* that is **194** .|
-| |cartitleurl|text|No|||
+| |cartitleurl|text|No|||Title of ads.|
 | |cartitlename|text|No|||
-| |sellerttype|int(11)|No|||
-|INDEX |carmake|varchar(255)|No|||
-|INDEX |carmodel|varchar(255)|No|||
-|INDEX |kilometers|int(11)|No|||
-|INDEX  |price|int(255)|No|||
-| |registrationmonth|int(11)|Yes|ZERO||
-|PRIMARY,INDEX|registrationyears|int(11)|No|||
-| |damegedcar|varchar(25) |Yes|ZERO||
-| |green_epa_sticker|int(11) |Yes|ZERO||
-|INDEX  |power|int(11) |No|ZERO||
-| |emissionclass|varchar(255|Yes|ZERO||
-| |carcondition|varchar(255|Yes|ZERO||
-| |type|varchar(255|Yes|ZERO||
-| |warranty|varchar(25)|Yes|ZERO||
+| |sellerttype|int(11)|No||||
+|INDEX |carmake|varchar(255)|No|||Brand of the ads.|
+|INDEX |carmodel|varchar(255)|No|||Model number of the Brand.|
+|INDEX |kilometers|int(11)|No|||traveled distance by vehicle.|
+|INDEX  |price|int(255)|No|||Price of the ad.|
+| |registrationmonth|int(11)|Yes|ZERO||Registration month of the vehicle. |
+|PRIMARY,INDEX|registrationyears|int(11)|No|||Registration year of the vehicle.|
+| |damegedcar|varchar(25) |Yes|ZERO|||
+| |green_epa_sticker|int(11) |Yes|ZERO|||
+|INDEX  |power|int(11) |No|ZERO||Power of the vehicle.|
+| |emissionclass|varchar(255|Yes|ZERO||Euro emissions standard.|
+| |carcondition|varchar(255|Yes|ZERO|||
+| |type|varchar(255|Yes|ZERO||Category of vehicle.(e.g car, Truck) |
+| |warranty|varchar(25)|Yes|ZERO|||
 | |engine_size|varchar(255) |Yes|ZERO||
-| |engine_type|varchar(255) |Yes|ZERO||
-| |assembly|varchar(255) |Yes|ZERO||
-| INDEX |color|varchar(255) |Yes|ZERO||
-| |insurance|varchar(255) |Yes|ZERO||
+| |engine_type|varchar(255) |Yes|ZERO||Kind of flue(e.g Diesel, Benzine).|
+| |assembly|varchar(255) |Yes|ZERO|||
+| INDEX |color|varchar(255) |Yes|ZERO||Color of the vehicle.|
+| |insurance|varchar(255) |Yes|ZERO|||
 | |location|text|Yes|ZERO||
 | |description|text|Yes|ZERO||
-| |latitude|double|Yes|ZERO||
-| |longitude|double|Yes|ZERO||
-| |city|varchar(150)|Yes|ZERO||
-|INDEX  |postcode|int(6)|Yes|ZERO||
-| |contact|varchar(15)|Yes|ZERO||
-| |transmission|varchar(100)|Yes|ZERO||
+| |latitude|double|Yes|ZERO||Latitude of address from where user is posting  the ads. For other network ads we have default value that is zero.|
+| |longitude|double|Yes|ZERO||Longitude of address from where user is posting  the ads. For other network ads we have default value that is zero.|
+| |city|varchar(150)|Yes|ZERO||From which city vehicle belongs to.  |
+|INDEX  |postcode|int(6)|Yes|ZERO||From which Zip code vehicle belongs to. |
+| |contact|varchar(15)|Yes|ZERO||Contact number of the registered users. If ads is from other network then it has no value.|
+| |transmission|varchar(100)|Yes|ZERO||What kind of transmission vehicle have (eg. Manual, automatic)|
 | |environment|varchar(100)|Yes|ZERO||
 | |makeyear|varchar(255) |Yes|ZERO||
 | |youtubelink|varchar(255) |Yes|ZERO||
