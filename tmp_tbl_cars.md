@@ -6,20 +6,20 @@
 
 | Key | ColumnName | Data type | Null | Default | References | Description|
 | ----| ---| -------| -----| ---------| -------------| ------------------|
-| |carid|int(11)|No|||
+|PRIMARY |carid|int(11)|No|||
 | |userid|int(11)|No|||
 | |cartitleurl|text|No|||
 | |cartitlename|text|No|||
 | |sellerttype|int(11)|No|||
-| |carmake|varchar(255)|No|||
-| |carmodel|varchar(255)|No|||
-| |kilometers|int(11)|No|||
-| |price|int(255)|No|||
+|INDEX |carmake|varchar(255)|No|||
+|INDEX |carmodel|varchar(255)|No|||
+|INDEX |kilometers|int(11)|No|||
+|INDEX  |price|int(255)|No|||
 | |registrationmonth|int(11)|Yes|ZERO||
-| |registrationyears|int(11)|No|||
+|PRIMARY,INDEX|registrationyears|int(11)|No|||
 | |damegedcar|varchar(25) |Yes|ZERO||
 | |green_epa_sticker|int(11) |Yes|ZERO||
-| |power|int(11) |No|ZERO||
+|INDEX  |power|int(11) |No|ZERO||
 | |emissionclass|varchar(255|Yes|ZERO||
 | |carcondition|varchar(255|Yes|ZERO||
 | |type|varchar(255|Yes|ZERO||
@@ -27,14 +27,14 @@
 | |engine_size|varchar(255) |Yes|ZERO||
 | |engine_type|varchar(255) |Yes|ZERO||
 | |assembly|varchar(255) |Yes|ZERO||
-| |color|varchar(255) |Yes|ZERO||
+| INDEX |color|varchar(255) |Yes|ZERO||
 | |insurance|varchar(255) |Yes|ZERO||
 | |location|text|Yes|ZERO||
 | |description|text|Yes|ZERO||
 | |latitude|double|Yes|ZERO||
 | |longitude|double|Yes|ZERO||
 | |city|varchar(150)|Yes|ZERO||
-| |postcode|int(6)|Yes|ZERO||
+|INDEX  |postcode|int(6)|Yes|ZERO||
 | |contact|varchar(15)|Yes|ZERO||
 | |transmission|varchar(100)|Yes|ZERO||
 | |environment|varchar(100)|Yes|ZERO||
@@ -63,7 +63,7 @@
 | |Version|varchar(200)|Yes|ZERO||
 | |VAT|varchar(200)|Yes|ZERO||
 | |image_source|varchar(200)|Yes|ZERO||
-| |goal_url|varchar(200)|Yes|ZERO||
+|UNIQUE |goal_url|varchar(200)|Yes|ZERO||
 | |VB|varchar(200)|Yes|ZERO||
 | |adnr|int(11|Yes|||
 | |scrapper_id|int(11)|Yes|ZERO||
@@ -87,7 +87,7 @@
 
 | Key name| Columns| Description|
 | --------| -------| -----------|
-|||
+|goal_url|goal_url||
 </details>
 <details>
     <summary>Uses</summary> 
