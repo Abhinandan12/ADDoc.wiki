@@ -45,7 +45,7 @@
 | |streetnumber|varchar(255)|Yes|ZERO||From which street number vehicle belongs to.|
 | |carfeatures|text|Yes|ZERO||In case of au2 ads we have car features. If ads are from other network then it is blank.|
 | |carpostdate|datetime|Yes|ZERO||Date and Time when registered user have posted the ads. In case if ads is from other network we do not have any information about the the date and time. |
-| |isactive|tinyint(4) |Yes|ZERO|If *isactive=0* means ads is active to get searched by other users. If *isactive=1* means user or admin has deactivate the car that means ad will not be visible on the search.|
+| |isactive|tinyint(4) |Yes|ZERO||If *isactive=0* means ads is active to get searched by other users. If *isactive=1* means user or admin has deactivate the car that means ad will not be visible on the search.|
 | |isdeleted|tinyint(4)|Yes|ZERO||
 | |issellstatus|tinyint(4)|Yes|ZERO||
 | |is_highlighted|tinyint(4)|Yes|ZERO||
