@@ -6,7 +6,7 @@
 
 | Key | ColumnName | Data type | Null | Default | References | Description|
 | ----| ---| -------| -----| ---------| -------------| ------------------|
-|PRIMARY |carid|int(11)|No|||
+|PRIMARY |carid|int(11)|No||Each ad is assigned with a unique number.|
 | |userid|int(11)|No|||
 | |cartitleurl|text|No|||
 | |cartitlename|text|No|||
