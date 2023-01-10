@@ -18,8 +18,7 @@
 
 | Foreign table| Primary table| Joins| Description|
 | -------------| -------------| -----| -----------|
-|tbl_car_images|[tmp_tbl_cars](https://github.com/Abhinandan12/Test/wiki/tmp_tbl_cars)||foriegnkey_tbl_car_images
-Foreign key constraint referencing  *carid*. |
+|tbl_car_images|[tmp_tbl_cars](https://github.com/Abhinandan12/Test/wiki/tmp_tbl_cars)||foriegnkey_tbl_car_images Foreign key constraint referencing *carid*. |
 |||||
 |||||
 </details>
