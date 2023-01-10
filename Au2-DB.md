@@ -8,7 +8,7 @@
 | [tbl_adminusers](https://github.com/Abhinandan12/Test/wiki/tbl_adminusers)       | active     | This table contains the login details of admin.                    |
 | [tbl_carfeatures](https://github.com/Abhinandan12/Test/wiki/tbl_carfeatures)      | active     | This table contains the car features with multiple language.       |
 | tbl_cars_duplicates  | inactive   |                                                                    |
-| tbl_car_images       | inactive   |                                                                    |
+| [tbl_car_images](https://github.com/Abhinandan12/Test/wiki/tbl_car_images)       | active   |Contains File name of ads image posted by users on website.|
 | [tbl_car_owner](https://github.com/Abhinandan12/Test/wiki/tbl_car_owner)      | active     | Which car belongs to which user? Related using user_id and car_id. |
 | [tbl_colors](https://github.com/Abhinandan12/Test/wiki/tbl_colors)           | active     | Models and its color in multiple language.                         |
 | [tbl_comments](https://github.com/Abhinandan12/Test/wiki/tbl_comments)         | active     | Users Comment                                                      |
