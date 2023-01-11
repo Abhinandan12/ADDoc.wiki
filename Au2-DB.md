@@ -15,7 +15,7 @@
 | [tbl_contacts](https://github.com/Abhinandan12/Test/wiki/tbl_contacts)         | active     | Contains all details submitted through contact form.                         |
 | [tbl_country](https://github.com/Abhinandan12/Test/wiki/tbl_country)          | active     | Country name, Nick name, and phone code.                           |
 | tbl_data_images      | inactive   |                                                                    |
-| [tbl_distance](https://github.com/Abhinandan12/Test/wiki/tbl_distance)         | active     | Contains predefined Radius.                                        |
+| [tbl_distance](https://github.com/Abhinandan12/Test/wiki/tbl_distance)         | active     | Contains predefined Distance.                                        |
 | [tbl_favorites](https://github.com/Abhinandan12/Test/wiki/tbl_favorites)        | active     | Contains favourite ads of users with date and time.                |
 | tbl_featurespayment  | inactive   |                                                                    |
 | [tbl_like_comments](https://github.com/Abhinandan12/Test/wiki/tbl_like_comments)    | active     | It contains users' comments with comment id. Does that comment of the user being liked? |
