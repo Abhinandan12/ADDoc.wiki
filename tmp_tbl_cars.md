@@ -94,4 +94,8 @@
 </details>
 <details>
     <summary>Used By</summary> 
+
+* [tbl_car_images](https://github.com/Abhinandan12/Test/wiki/tbl_car_images)
+* [tbl_comments](https://github.com/Abhinandan12/Test/wiki/tbl_comments)
+* [tbl_favorites](https://github.com/Abhinandan12/Test/wiki/tbl_favorites)
 </details>
