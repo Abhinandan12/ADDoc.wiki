@@ -1,4 +1,4 @@
-**Description:** 
+**Description:** Contains File name of ads image posted by users on website.
 
 
 <details>
@@ -31,6 +31,7 @@
 </details>
 <details>
     <summary>Uses</summary> 
+* [tmp_tbl_cars](https://github.com/Abhinandan12/Test/wiki/tmp_tbl_cars)
 </details>
 <details>
     <summary>Used By</summary> 
