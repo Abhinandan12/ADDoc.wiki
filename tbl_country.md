@@ -6,7 +6,13 @@
 
 | Key | ColumnName | Data type | Null | Default | References | Description|
 | ----| ---| -------| -----| ---------| -------------| ------------------|
-|| ||||||
+|Primary|id |int(11)|No|||Numeric Id used for reference for each country name.|
+||iso |char(2)|No|||two-letter country codes.|
+||name |varchar(80)|No|||Name of the country|
+||nicename |varchar(80)|No|||??|
+||iso3 |char(3) |Yes|Null||Three-letter country codes.|
+||numcode |smallint(6)|Yes|Null||??|
+||phonecode |int(5)|No|||Phone code of each country.|
 
 
 </details>
