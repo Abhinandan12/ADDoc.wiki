@@ -1,4 +1,4 @@
-**Description:** 
+**Description:** Contains predefined Distance. Used by the Stored procedure [prd_generate_zipcode_radius (https://github.com/Abhinandan12/Test/wiki/prd_generate_zipcode_radius) to generate a group of zips that is within the fixed distance.
 
 
 <details>
@@ -6,7 +6,7 @@
 
 | Key | ColumnName | Data type | Null | Default | References | Description|
 | ----| ---| -------| -----| ---------| -------------| ------------------|
-|| ||||||
+|| |distance|int(11)|No||A fixed distance.|
 
 
 </details>
