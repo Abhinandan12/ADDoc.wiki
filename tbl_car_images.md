@@ -7,7 +7,7 @@
 | Key | ColumnName | Data type | Null | Default | References | Description|
 | ----| ---| -------| -----| ---------| -------------| ------------------|
 |PRIMARY|id |int(11)|NO|||Reference for each image.|
-||car_id |int(11)|NO|||ID of ads referencing to *carid* of table [tmp_tbl_cars](https://github.com/Abhinandan12/Test/wiki/tmp_tbl_cars).|
+||car_id |int(11)|NO||[tmp_tbl_cars](https://github.com/Abhinandan12/Test/wiki/tmp_tbl_cars)|ID of ads.|
 ||file_name|char(80)|NO|||File name of image.|
 ||order_id|tinyint(4)|NO|1||??|
 
