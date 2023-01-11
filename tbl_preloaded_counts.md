@@ -6,12 +6,12 @@
 
 | Key | ColumnName | Data type | Null | Default | References | Description|
 | ----| ---| -------| -----| ---------| -------------| ------------------|
-||price_id|int(11) ||||||
-||registrationyears|int(11)|
-||postcode|int(11)|
-||carmake |varchar(100)|
-||carmodel|varchar(150)|
-||total_count|bigint(20)|
+||price_id|int(11) |No|||Reference id  for each price range. |
+||registrationyears|int(11)|No|||Registration year of vehicles.|
+||postcode|int(11)|No|||Zipcode of vehicles.|
+||carmake |varchar(100)|No|||manufacture Of vehicles. |
+||carmodel|varchar(150)|No|||Models Of vehicles. |
+||total_count|bigint(20)|No|||Total count of ads groped by *price_id,registrationyears,postcode,carmake,carmodel* |
 
 
 </details>
