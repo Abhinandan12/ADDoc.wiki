@@ -1,4 +1,7 @@
-**Description:** 
+**Description:** Contains information of exchanged messages between buyer and sellers.
+
+
+
 
 
 <details>
