@@ -79,8 +79,8 @@
 | Foreign table| Primary table| Joins| Description|
 | -------------| -------------| -----| -----------|
 |[tbl_car_images](https://github.com/Abhinandan12/Test/wiki/tbl_car_images/_edit)|tmp_tbl_cars||foriegnkey_tbl_car_images Foreign key constraint referencing *carid*. |
-|||||
-|||||
+|[tbl_comments](https://github.com/Abhinandan12/Test/wiki/tbl_comments)|tmp_tbl_cars||tbl_comments_ibfk_2 Foreign key constraint referencing carid.|
+|[tbl_favorites](https://github.com/Abhinandan12/Test/wiki/tbl_favorites)|tmp_tbl_cars||tbl_favorites_vehicle Foreign key constraint referencing carid.|
 </details>
 <details>
     <summary>Unique Keys</summary> 
