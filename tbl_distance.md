@@ -6,7 +6,7 @@
 
 | Key | ColumnName | Data type | Null | Default | References | Description|
 | ----| ---| -------| -----| ---------| -------------| ------------------|
-|| |distance|int(11)|No||A fixed distance.|
+| |distance|int(11)|No|||A fixed distance.|
 
 
 </details>
