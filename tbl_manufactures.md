@@ -1,4 +1,4 @@
-**Description:** 
+**Description:** Contains information about manufactures in multiple languages.
 
 
 <details>
