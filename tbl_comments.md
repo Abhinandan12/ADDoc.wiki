@@ -6,7 +6,7 @@
 
 | Key | ColumnName | Data type | Null | Default | References | Description|
 | ----| ---| -------| -----| ---------| -------------| ------------------|
-||comment_id |int(11)|NO|||Id for each comment. |
+|PRIMARY|comment_id |int(11)|NO|||Id for each comment. |
 ||vehicle_id |int(11)|NO||[tmp_tbl_cars](https://github.com/Abhinandan12/Test/wiki/tmp_tbl_cars)|Id of ads which got the the comment.|
 ||userid|int(11)|NO||[tbl_users](https://github.com/Abhinandan12/Test/wiki/tbl_users)|Id of the user who have commented on the ad.|
 ||commenttext|text|NO|||Comment Content.|
@@ -21,8 +21,8 @@
 
 | Foreign table| Primary table| Joins| Description|
 | -------------| -------------| -----| -----------|
-|||||
-|||||
+|tbl_comments|[tmp_tbl_cars](https://github.com/Abhinandan12/Test/wiki/tmp_tbl_cars)||tbl_comments_ibfk_2 Foreign key constraint referencing *carid*. |
+|tbl_comments|[tbl_users](https://github.com/Abhinandan12/Test/wiki/tbl_users)||tbl_comments_ibfk_1 Foreign key constraint referencing *u_id*.|
 |||||
 </details>
 <details>
@@ -34,6 +34,10 @@
 </details>
 <details>
     <summary>Uses</summary> 
+
+* [tmp_tbl_cars](https://github.com/Abhinandan12/Test/wiki/tmp_tbl_cars)
+* [tbl_users](https://github.com/Abhinandan12/Test/wiki/tbl_users)
+
 </details>
 <details>
     <summary>Used By</summary> 
