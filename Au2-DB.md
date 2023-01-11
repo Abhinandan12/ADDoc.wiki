@@ -18,7 +18,7 @@
 | [tbl_distance](https://github.com/Abhinandan12/Test/wiki/tbl_distance)         | active     | Contains predefined Distance.                                        |
 | [tbl_favorites](https://github.com/Abhinandan12/Test/wiki/tbl_favorites)        | active     | Contains favourite ads of users with date and time.                |
 | tbl_featurespayment  | inactive   |                                                                    |
-| [tbl_like_comments](https://github.com/Abhinandan12/Test/wiki/tbl_like_comments)    | active     | It contains users' comments with comment id. Does that comment of the user being liked? |
+| [tbl_like_comments](https://github.com/Abhinandan12/Test/wiki/tbl_like_comments)    | active     |it contains information about the liked comment of users.|
 | [tbl_likes](https://github.com/Abhinandan12/Test/wiki/tbl_likes)            | active     | Details about which ad has been liked by which user.               |
 | [tbl_manufactures](https://github.com/Abhinandan12/Test/wiki/tbl_manufactures)     | active     | Contains information about manufactures in multiple languages.    |
 | [tbl_messages](https://github.com/Abhinandan12/Test/wiki/tbl_messages)         | active     | Contains information of exchanged messages between buyer and sellers.|
