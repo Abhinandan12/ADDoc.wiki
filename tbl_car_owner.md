@@ -6,7 +6,9 @@
 
 | Key | ColumnName | Data type | Null | Default | References | Description|
 | ----| ---| -------| -----| ---------| -------------| ------------------|
-|| ||||||
+|PRIMARY|userid |int(11)|NO|||??|
+|PRIMARY|carid|int(11)|NO|||??|
+
 
 
 </details>
