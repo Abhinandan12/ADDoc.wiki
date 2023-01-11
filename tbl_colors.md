@@ -6,7 +6,11 @@
 
 | Key | ColumnName | Data type | Null | Default | References | Description|
 | ----| ---| -------| -----| ---------| -------------| ------------------|
-|| ||||||
+|PRIMARY|id|int(11)|NO|||ID of the color.|
+||name|varchar(255)|NO|||Name of the color in English.|
+||model_name|varchar(255)|NO|||Vehicle Model.|
+||status|int(11)|NO|||??|
+||name_gr|varchar(500)|NO|Null||Name of the color in German.|
 
 
 </details>
