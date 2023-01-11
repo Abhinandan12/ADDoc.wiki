@@ -6,7 +6,11 @@
 
 | Key | ColumnName | Data type | Null | Default | References | Description|
 | ----| ---| -------| -----| ---------| -------------| ------------------|
-|| ||||||
+|PRIMARY|manufactureid |int(11)|No|||Numerical Id reference for each manufacture.  |
+||manufacturename |varchar(255)|No|||Manufacture name in English. |
+||manufacturename_gr |varchar(255)|No|||Manufacture name in German.|
+||manufacturename_itly |varchar(255)|No|||Manufacture name in Itly.|
+||datetime |datetime |No|||Date and time when a Manufacture was added. |
 
 
 </details>
