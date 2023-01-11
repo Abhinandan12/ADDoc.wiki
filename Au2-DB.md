@@ -12,7 +12,7 @@
 | [tbl_car_owner](https://github.com/Abhinandan12/Test/wiki/tbl_car_owner)      | active     | Which car belongs to which user? Related using user_id and car_id. **Need more Explanation**  |
 | [tbl_colors](https://github.com/Abhinandan12/Test/wiki/tbl_colors)           | active     | Models and its color in multiple language.                         |
 | [tbl_comments](https://github.com/Abhinandan12/Test/wiki/tbl_comments)         | active     | Users Comment                                                      |
-| [tbl_contacts](https://github.com/Abhinandan12/Test/wiki/tbl_contacts)         | active     | Contains all details through contact form.                         |
+| [tbl_contacts](https://github.com/Abhinandan12/Test/wiki/tbl_contacts)         | active     | Contains all details submitted through contact form.                         |
 | [tbl_country](https://github.com/Abhinandan12/Test/wiki/tbl_country)          | active     | Country name, Nick name, and phone code.                           |
 | tbl_data_images      | inactive   |                                                                    |
 | [tbl_distance](https://github.com/Abhinandan12/Test/wiki/tbl_distance)         | active     | Contains predefined Radius.                                        |
