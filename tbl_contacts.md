@@ -1,5 +1,4 @@
-**Description:** 
-
+**Description:** Contains all details submitted through contact form.
 
 <details>
     <summary>Columns details</summary> 
