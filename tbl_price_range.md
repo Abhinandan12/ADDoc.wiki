@@ -1,4 +1,4 @@
-**Description:** 
+**Description:**  Contains predefined ids for each price range.
 
 
 <details>
@@ -6,7 +6,9 @@
 
 | Key | ColumnName | Data type | Null | Default | References | Description|
 | ----| ---| -------| -----| ---------| -------------| ------------------|
-|| ||||||
+|Primary|id |int(11)|No|||Numeric Id referencing each price range.|
+||price_from|int(11)|No|||Price From.|
+||price_to|int(11)|No|||Price To|
 
 
 </details>
