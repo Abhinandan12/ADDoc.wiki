@@ -6,7 +6,7 @@
 
 | Key | ColumnName | Data type | Null | Default | References | Description|
 | ----| ---| -------| -----| ---------| -------------| ------------------|
-||msg_id |int(11)|No|||Numeric Id reference for each message.|
+|Primary|msg_id |int(11)|No|||Numeric Id reference for each message.|
 ||vehicle_id |int(11)|No|||Ad id of for which user is exchanging  messages.|
 ||sender_id |int(11)|No||[tbl_users](https://github.com/Abhinandan12/Test/wiki/tbl_users)|User Id Who have send the message.|
 ||reciverid |int(11)|No||[tbl_users](https://github.com/Abhinandan12/Test/wiki/tbl_users)|User Id who have received the message.|
