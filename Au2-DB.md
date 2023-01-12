@@ -28,7 +28,7 @@
 | [tbl_price_range](https://github.com/Abhinandan12/Test/wiki/tbl_price_range)     | active           |Contains predefined ids for each price range.|
 | [tbl_reset_token](https://github.com/Abhinandan12/Test/wiki/tbl_reset_token)      | active           |Contains generated code  when users request for forget password.|
 | tbl_scrapper_record  |                  |                                                                    |
-| [tbl_user_activation](https://github.com/Abhinandan12/Test/wiki/tbl_user_activation)  | active           |                                                                    |
+| [tbl_user_activation](https://github.com/Abhinandan12/Test/wiki/tbl_user_activation)  | active|It contains the activation token during the registration process.|
 | [tbl_users](https://github.com/Abhinandan12/Test/wiki/tbl_users)           | active           |                                                                    |
 | tbl_viewsdetails     |                  |                                                                    |
 | [tbl_zipcode_distance](https://github.com/Abhinandan12/Test/wiki/tbl_zipcode_distance) |  active          | tbl_zipcode_distance is created using a  procedure, named [prd_generate_zipcode_radius](https://github.com/Abhinandan12/Test/wiki/prd_generate_zipcode_radius). This is the table that pre count the total zip codes that lie in a particular radius. tbl_zipcode_distance has been used for fast retrieval of cars, if only the postcode and radius filter gets selected on the website.                                                                   |
