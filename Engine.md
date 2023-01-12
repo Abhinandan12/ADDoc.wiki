@@ -24,9 +24,9 @@
 |         | emissionsclass     | text       | YES  | NULL   |           |             |
 |         | kilometers         | text       | YES  | NULL   |           |             |
 |         | color              | text       | YES  | NULL   |           |             |
-|         | Time               | text       | YES  | NULL   |           |             |
+|         | Time               | text       | YES  | NULL   |           | ??            |
 |         | Company            | text       | YES  | NULL   |           |             |
-|         | StartAt            | text       | YES  | NULL   |           |             |
+|         | StartAt            | text       | YES  | NULL   |           | ??            |
 |         | goal_url           | text       | YES  | NULL   |           |             |
 |         | sellertype         | text       | YES  | NULL   |           |             |
 |         | spider             | text       | YES  | NULL   |           |             |
@@ -39,17 +39,17 @@
 |         | price              | text       | YES  | NULL   |           |             |
 |         | examination_month  | text       | YES  | NULL   |           |             |
 | Unique  | Url                | text       | YES  | NULL   |           |             |
-|         | Saled              | text       | YES  | NULL   |           |             |
-|         | Version            | text       | YES  | NULL   |           |             |
+|         | Saled              | text       | YES  | NULL   |           |  ??           |
+|         | Version            | text       | YES  | NULL   |           |  ??           |
 |         | cartitlename       | text       | YES  | NULL   |           |             |
 |         | cartitleurl        | text       | YES  | NULL   |           |             |
-|         | userid             | text       | YES  | NULL   |           |             |
+|         | userid             | text       | YES  | NULL   |           | ??            |
 |         | country            | text       | YES  | NULL   |           |             |
 |         | Email              | text       | YES  | NULL   |           |             |
 |         | Phone              | text       | YES  | NULL   |           |             |
 |         | Features           | text       | YES  | NULL   |           |             |
-|         | creation_processed | tinyint(1) | NO   | 0      |           |             |
-|         | processed          | tinyint(1) | NO   | 0      |           |             |
+|         | creation_processed | tinyint(1) | NO   | 0      |           |   ??          |
+|         | processed          | tinyint(1) | NO   | 0      |           |   ??          |
 
 
 </details>
