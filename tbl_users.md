@@ -40,8 +40,10 @@
 
 | Foreign table| Primary table| Joins| Description|
 | -------------| -------------| -----| -----------|
-|||||
-|||||
+|[tbl_comments](https://github.com/Abhinandan12/Test/wiki/tbl_comments)|tbl_users||tbl_comments_ibfk_1 Foreign key constraint referencing *u_id*.|
+|[tbl_favorites](https://github.com/Abhinandan12/Test/wiki/tbl_favorites)|tbl_users|| tbl_favorites_ibfk_1 Foreign key constraint referencing *u_id*. |
+|[tbl_messages](https://github.com/Abhinandan12/Test/wiki/tbl_messages)|tbl_users||tbl_messages_ibfk_2 Foreign key constraint referencing *u_id*.|
+|tbl_messages|tbl_users||tbl_messages_ibfk_3 Foreign key constraint referencing *u_id*.|
 |||||
 </details>
 <details>
@@ -55,5 +57,10 @@
     <summary>Uses</summary> 
 </details>
 <details>
-    <summary>Used By</summary> 
+    <summary>Used By</summary>
+
+* [tbl_comments](https://github.com/Abhinandan12/Test/wiki/tbl_comments) 
+* [tbl_favorites](https://github.com/Abhinandan12/Test/wiki/tbl_favorites)
+* [tbl_messages](https://github.com/Abhinandan12/Test/wiki/tbl_messages)
+
 </details>
