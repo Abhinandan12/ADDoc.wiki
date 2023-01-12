@@ -1,4 +1,4 @@
-**Description:** 
+**Description:** Tbl_zipcode is a predefined table for postcode and its relevant latitude and longitude values.
 
 
 <details>
