@@ -1,4 +1,4 @@
-**Description:** 
+**Description:** Contains generated code when users request for forget password.
 
 
 <details>
