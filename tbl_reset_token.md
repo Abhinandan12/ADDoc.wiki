@@ -6,7 +6,12 @@
 
 | Key | ColumnName | Data type | Null | Default | References | Description|
 | ----| ---| -------| -----| ---------| -------------| ------------------|
-|| ||||||
+||id |int(11)|No||||
+||userId |int(11)|No||||
+||reset_token |varchar(500)|No||||
+||generation_time |datetime|No||||
+
+
 
 
 </details>
