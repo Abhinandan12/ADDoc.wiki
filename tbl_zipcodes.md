@@ -4,9 +4,12 @@
 <details>
     <summary>Columns details</summary> 
 
-| Key | ColumnName | Data type | Null | Default | References | Description|
-| ----| ---| -------| -----| ---------| -------------| ------------------|
-|| ||||||
+| Key     | ColumnName | DataType                 | Null | Default | References | Description |
+| ------- | ---------- | ------------------------ | ---- | ------- | ---------- | ----------- |
+| Primary | zipcode    | int(5) unsigned zerofill | NO   | NULL    |            |             |
+|         | name       | varchar(500)             | NO   | NULL    |            |  Name of the location that belongs to zipcode.           |
+|         | lat        | double                   | NO   | NULL    |            | Latitude of location             |
+|         | lon        | double                   | NO   | NULL    |            | Longitude of location.            |
 
 
 </details>
