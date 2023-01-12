@@ -36,6 +36,6 @@
 | test_data            |                  |                                                                    |
 | tmp_tbl_car_change   |                  |                                                                    |
 | [tmp_tbl_cars](https://github.com/Abhinandan12/Test/wiki/tmp_tbl_cars)         |   active         |All ads from xtool database are getting migrated into this table.We have [triggers](https://github.com/Abhinandan12/Test/wiki/Triggers) for delete,update and insert that sense the insertion, deletion and updation of cars in the tbl_tmp_cars table and updates the total_count in the [tbl_preloaded_counts](https://github.com/Abhinandan12/Test/wiki/tbl_preloaded_counts) table.|
-| user_cars            |                  |                                                                    |
+| [user_cars](https://github.com/Abhinandan12/Test/wiki/user_cars)            |active                  | This table contains ads details posted by registered users on website. |
 | zcars                |                  |                                                                    |
 | zip_coordinates      |                  |                                                                    |
