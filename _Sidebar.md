@@ -1,4 +1,4 @@
-[DataBase Modules](https://github.com/Abhinandan12/Au2mobileDatabaseDocumentation/wiki)
+[DataBase Modules](https://github.com/Abhinandan12/Au2mobileDatabaseDocumentation/wiki/DataBase-Modules)
 
 [Au2 DB Table Details and its status.](https://github.com/Abhinandan12/Test/wiki/Au2-DB)
 
