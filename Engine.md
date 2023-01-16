@@ -39,7 +39,7 @@
 |         | price              | text       | YES  | NULL   |           |             |
 |         | examination_month  | text       | YES  | NULL   |           |             |
 | Unique  | Url                | text       | YES  | NULL   |           |             |
-|         | Saled              | text       | YES  | NULL   |           |  ??           |
+|         | Saled              | text       | YES  | NULL   |           |If *Saled=No AND processed=0* means ad is not migrated into au2DB.If *Saled=Yes AND processed=1* means ad is not migrated into au2DB.|
 |         | Version            | text       | YES  | NULL   |           |  ??           |
 |         | cartitlename       | text       | YES  | NULL   |           |             |
 |         | cartitleurl        | text       | YES  | NULL   |           |             |
@@ -49,7 +49,7 @@
 |         | Phone              | text       | YES  | NULL   |           |             |
 |         | Features           | text       | YES  | NULL   |           |             |
 |         | creation_processed | tinyint(1) | NO   | 0      |           |   ??          |
-|         | processed          | tinyint(1) | NO   | 0      |           |   ??          |
+|         | processed          | tinyint(1) | NO   | 0      |           |if *Saled=No AND processed=0* means ad is not migrated into au2DB.If *Saled=Yes AND processed=1* means ad is not migrated into au2DB. |
 
 
 </details>
