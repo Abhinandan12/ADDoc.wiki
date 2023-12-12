@@ -69,8 +69,8 @@
 | |scrapper_id|int(11)|Yes|ZERO||
 | |Company|varchar(500)|Yes|ZERO||
 | |spider|varchar(500)|Yes|ZERO||
-| |modification_time|DATETIME|Yes|ZERO| Whenever there is any update on row this takes the CURRENT_TIMESTAMP. We are using this column in the LOGSTASH script to update the current updated data in the table to ES document.|
-| | Insertion_time |DATETIME|Yes|ZERO| Whenever we get data for the 1st time into tmp_tbl_cars table this column hold the 1st time insertion time value |
+| |modification_time|DATETIME|Yes|| |Whenever there is any update on row this takes the CURRENT_TIMESTAMP. We are using this column in the LOGSTASH script to update the current updated data in the table to ES document.|
+| | Insertion_time |DATETIME|Yes|| |Whenever we get data for the 1st time into tmp_tbl_cars table this column hold the 1st time insertion time value |
 
 
 
