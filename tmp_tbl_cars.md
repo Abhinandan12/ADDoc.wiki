@@ -46,7 +46,7 @@
 | |carfeatures|text|Yes|ZERO||In case of au2 ads we have car features. If ads are from other network then it is blank.|
 | |carpostdate|datetime|Yes|ZERO||Date and Time when registered user have posted the ads. In case if ads is from other network we do not have any information about the the date and time. |
 | |isactive|tinyint(4) |Yes|ZERO||If *isactive=0* means ads is active to get searched by other users. If *isactive=1* means user or admin has deactivate the car that means ad will not be visible on the search.|
-| |isdeleted|tinyint(4)|Yes|ZERO||
+| |isdeleted|BOOLEAN|Yes|ZERO||
 | |issellstatus|tinyint(4)|Yes|ZERO||
 | |is_highlighted|tinyint(4)|Yes|ZERO||
 | |is_repeatedupload|tinyint(4)|Yes|ZERO||
@@ -69,6 +69,9 @@
 | |scrapper_id|int(11)|Yes|ZERO||
 | |Company|varchar(500)|Yes|ZERO||
 | |spider|varchar(500)|Yes|ZERO||
+| |modification_time|DATETIME|Yes|ZERO| Whenever there is any update on row this takes the CURRENT_TIMESTAMP. We are using this column in the LOGSTASH script to update the current updated data in the table to ES document.|
+| | Insertion_time |DATETIME|Yes|ZERO| Whenever we get data for the 1st time into tmp_tbl_cars table this column hold the 1st time insertion time value |
+
 
 
 
